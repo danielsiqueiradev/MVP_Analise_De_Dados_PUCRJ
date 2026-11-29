@@ -42,7 +42,7 @@ jupyter notebook MVP_Precificacao_Ticket_Medio.ipynb
 - Ticket implícito subiu **todos os anos em termos nominais**: R$ 8,61 → R$ 15,00 (**+74%**) — mas ≈ IPCA acumulado (+70%): em R$ de dez/2017 ficou **estável (+7%)**, com queda real em 2015–16; a renda **real** (+72%) cresceu **pelo público** (+61%)
 - Prêmio é de **formato, não de gênero**: animação tem sessão típica barata (mediana R$ 7,2) mas blockbusters 3D a R$ 11,7 ponderado; `Vídeomusical` é o único caso de ticket alto (R$ 21,5 ponderado) com ocupação baixa (~48/sala) — comportamento de evento premium
 - Estrangeiras sustentam **ticket ~+12% e ocupação ~+69%** sobre as nacionais — sem trade-off explorado pelo cinema nacional
-- **Preço rígido, quantidade ajusta**: da estreia à semana 12 o ticket cai −23% a −28% enquanto a ocupação despenca −47% a −54%; no calendário, o ticket oscila 1,10× contra 1,49× da ocupação
+- **Preço rígido, quantidade ajusta**: da estreia à semana 12 o ticket cai −23 ~ 28% enquanto a ocupação despenca −47 ~ 54%; no calendário, o ticket oscila 1,10× contra 1,49× da ocupação
 - Elasticidade **diverge por origem** (testes formais): nas estrangeiras, ticket maior co-move com maior ocupação (pearson +0,15, p<0,001 — prêmio de blockbuster); nas nacionais a associação é **nula** (−0,04, p=0,24) — **não há evidência de retração de ocupação por preço**. Intra-obra, a ocupação varia ~1,8× o ticket — a quantidade ajusta, o preço é rígido
 - Uso futuro: a visão exportada em `data/` alimenta a regressão de `RENDA` com split temporal prescrito (treino ≤2015 / teste 2016–2017)
 
