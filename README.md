@@ -8,7 +8,7 @@ A base não traz preço de tabela; a razão `RENDA / PUBLICO` recupera o **ticke
 
 ## Dataset
 
-**Bilheteria de Obras por Semana** — ANCINE (Dados Abertos do Governo Federal / OCA), obtido em novembro de 2026. O mesmo arquivo é espelhado no Kaggle (`syfonseca/dados-abertos-ancine`), fonte alternativa usada pelo notebook em template Colab.
+**Bilheteria de Obras por Semana** — ANCINE (Dados Abertos do Governo Federal / OCA), obtido em novembro de 2026.
 
 - ~51 mil registros × 15 colunas — unidade: obra (`CPB_ROE`) × semana de exibição
 - 3.876 obras, anos cinematográficos 2009–2017
@@ -19,7 +19,6 @@ A base não traz preço de tabela; a razão `RENDA / PUBLICO` recupera o **ticke
 
 ```
 ├── MVP_Precificacao_Ticket_Medio.ipynb         # notebook/relatório — entregável
-├── MVP — Análise de Dados e Boas Práticas.ipynb # versão no template oficial, editada via Colab
 ├── data/BilheteriaObrasSemana.csv              # dataset versionado
 ├── data/bilheteria_ativo_ticket_2009_2017.csv  # visão derivada (gerada pelo notebook)
 ├── requirements.txt
@@ -37,7 +36,6 @@ jupyter notebook MVP_Precificacao_Ticket_Medio.ipynb
 `https://colab.research.google.com/github/danielsiqueiradev/MVP_Analise_De_Dados_PUCRJ/blob/main/MVP_Precificacao_Ticket_Medio.ipynb`
 — o dataset é carregado pela URL raw do próprio repositório, sem upload manual.
 
-O notebook em template (`MVP — Análise de Dados e Boas Práticas.ipynb`) foi editado no Colab e carrega os dados via `kagglehub` — no Colab a dependência já vem pré-instalada.
 
 ## Principais achados
 
