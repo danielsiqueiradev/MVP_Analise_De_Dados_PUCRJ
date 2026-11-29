@@ -1,5 +1,7 @@
 # MVP — Análise de Dados: Precificação Implícita e Elasticidade de Ticket Médio (Cinema no Brasil, 2009–2017)
 
+> MVP de Análise de Dados (PUC-Rio): precificação implícita e elasticidade do ticket médio no cinema brasileiro, 2009–2017 (dados ANCINE).
+
 MVP da sprint de **Análise de Dados** da pós-graduação em Ciência de Dados e Analytics — **PUC-RJ**.
 
 ## Objetivo
